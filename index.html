@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Posada Informática 2026 · UNSIS</title>
+  <meta name="description" content="La posada de la Licenciatura en Informática de la Universidad de la Sierra Sur. Viernes 18 de diciembre de 2026, después de la calenda por las calles de Miahuatlán. Ponche, piñata y convivencia.">
+  <meta name="theme-color" content="#07141f">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Posada Informática 2026 · UNSIS">
+  <meta property="og:description" content="Viernes 18 de diciembre de 2026, después de la calenda por Miahuatlán. Ponche, piñata y mucha convivencia.">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary">
+
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%23a81f33'/%3E%3Cpath d='M50 16l9 22 24 2-18 16 6 24-21-13-21 13 6-24-18-16 24-2z' fill='%23ffd98a'/%3E%3C/svg%3E">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,700&family=Outfit:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="papel-flag" viewBox="0 0 100 132">
+      <path fill-rule="evenodd" d="M0 0h100v113l-10 10-10-10-10 10-10-10-10 10-10-10-10 10-10-10-10 10-10-10-10 10-10-10V0Zm18 20 8 8-8 8-8-8 8-8Zm64 0 8 8-8 8-8-8 8-8ZM37 50a13 13 0 1 0 26 0 13 13 0 1 0-26 0Zm-7 30 7 8-7 8-7-8 7-8Zm40 0 7 8-7 8-7-8 7-8Zm-20 0 8 8-8 8-8-8 8-8Z"/>
+    </symbol>
+  </svg>
+
+  <canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+  <header class="topbar" id="topbar">
+    <div class="topbar__inner">
+      <a class="brand" href="#inicio">
+        <i data-lucide="star" aria-hidden="true"></i>
+        Posada Informática <span class="brand__year">2026</span>
+      </a>
+      <nav class="topbar__nav" aria-label="Secciones">
+        <a href="#programa">Programa</a>
+        <a href="#detalles">Detalles</a>
+        <a href="#calenda">Calenda</a>
+      </nav>
+      <span class="topbar__date">18 · DIC</span>
+    </div>
+  </header>
+
+  <main id="contenido" tabindex="-1">
+    <section class="hero" id="inicio">
+      <div class="papel" aria-hidden="true">
+        <svg class="papel__string" viewBox="0 0 1440 36" preserveAspectRatio="none" focusable="false">
+          <path d="M0 6Q240 26 480 6T960 6T1440 6" fill="none" stroke="rgba(253,245,230,.32)" stroke-width="2" vector-effect="non-scaling-stroke"/>
+        </svg>
+        <div class="papel__row">
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#e0424f;--d:-.4s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f3b13c;--d:-1.1s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#1c8f63;--d:-2.2s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f27c8d;--d:-.8s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f7e7c6;--d:-1.7s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#379c96;--d:-2.8s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f3b13c;--d:-.6s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#e0424f;--d:-1.4s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#1c8f63;--d:-2.4s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f27c8d;--d:-.3s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#f7e7c6;--d:-1.9s" aria-hidden="true"><use href="#papel-flag"/></svg>
+          <svg class="flag" viewBox="0 0 100 132" style="--c:#379c96;--d:-1s" aria-hidden="true"><use href="#papel-flag"/></svg>
+        </div>
+      </div>
+
+      <div class="hero__stars" id="stars" aria-hidden="true"></div>
+
+      <div class="hero__inner">
+        <p class="eyebrow">Universidad de la Sierra Sur &middot; Licenciatura en Informática</p>
+
+        <h1 class="hero__title">
+          <span class="hero__posada">Posada</span>
+          <span class="hero__info">Informática</span>
+          <span class="hero__year">2026</span>
+        </h1>
+
+        <p class="hero__lead">
+          Después de la calenda universitaria.
+        </p>
+
+        <p class="date-ribbon">
+          <i data-lucide="star" aria-hidden="true"></i>
+          <strong>Viernes 18 de diciembre de 2026</strong>
+          <span aria-hidden="true">·</span>
+          <span>Miahuatlán, Oaxaca</span>
+        </p>
+
+        <h2 class="sr-only">Cuenta regresiva para la posada</h2>
+        <div class="countdown" id="countdown">
+          <div class="countdown__unit">
+            <span class="countdown__num" data-unit="days">--</span>
+            <span class="countdown__label">Días</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__num" data-unit="hours">--</span>
+            <span class="countdown__label">Horas</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__num" data-unit="minutes">--</span>
+            <span class="countdown__label">Minutos</span>
+          </div>
+          <div class="countdown__unit">
+            <span class="countdown__num" data-unit="seconds">--</span>
+            <span class="countdown__label">Segundos</span>
+          </div>
+        </div>
+        <p class="countdown__note" id="countdown-note">Hora: 9:00 &middot; La fiesta empieza al terminar la calenda</p>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#programa">Ver el programa</a>
+        </div>
+      </div>
+
+      <svg class="hero__hills" viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <path fill="#103a4d" opacity=".8" d="M0 236 96 178l92 36 98-64 86 46 94-56 90 46 92-58 96 54 92-34 94 50 94-42 96 48 90-42 98 36 132-48v198H0Z"/>
+        <path fill="#071d2a" d="M0 268l84-36 82 26 92-40 88 36 92-28 82 36 94-38 92 34 94-28 92 36 94-30 92 32 94-30 94 26 90-28 80 28v86H0Z"/>
+        <g fill="#ffd98a" opacity=".75">
+          <circle cx="148" cy="294" r="1.6"/><circle cx="196" cy="302" r="1.2"/><circle cx="244" cy="290" r="1.4"/>
+          <circle cx="330" cy="300" r="1.3"/><circle cx="376" cy="288" r="1.7"/><circle cx="448" cy="302" r="1.2"/>
+          <circle cx="528" cy="294" r="1.5"/><circle cx="604" cy="306" r="1.3"/><circle cx="678" cy="292" r="1.8"/>
+          <circle cx="744" cy="302" r="1.2"/><circle cx="818" cy="296" r="1.5"/><circle cx="892" cy="286" r="1.3"/>
+          <circle cx="948" cy="302" r="1.7"/><circle cx="1024" cy="294" r="1.2"/><circle cx="1108" cy="304" r="1.4"/>
+          <circle cx="1180" cy="290" r="1.6"/><circle cx="1256" cy="300" r="1.2"/><circle cx="1320" cy="288" r="1.5"/>
+          <circle cx="1382" cy="300" r="1.3"/>
+        </g>
+      </svg>
+    </section>
+
+    <section class="section section--paper" id="programa">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker"><i data-lucide="star" aria-hidden="true"></i> Este es el plan agendado</p>
+
+        </header>
+
+        <ol class="timeline">
+          <li>
+            <span class="step__num" aria-hidden="true">01</span>
+            <div>
+              <h3>La calenda</h3>
+              <p>
+                Recorremos las calles de Miahuatlán con la comunidad universitaria.
+                Trae gorro: se camina, se canta y se saluda a medio pueblo.
+              </p>
+              <span class="tag tag--pending">Punto de reunión por confirmar</span>
+            </div>
+          </li>
+          <li>
+            <span class="step__num" aria-hidden="true">02</span>
+            <div>
+              <h3>Llegada a la posada</h3>
+              <p>
+                Al terminar el recorrido nos reunimos en la sede. Aquí empieza lo bueno:
+                luces, música y caras conocidas de todos los semestres.
+              </p>
+              <span class="tag tag--pending">Sede por confirmar</span>
+            </div>
+          </li>
+          <li>
+            <span class="step__num" aria-hidden="true">03</span>
+            <div>
+              <h3>Ponche y buñuelos</h3>
+              <p>
+                Para entrar en calor después de la caminata. Trae tu taza si quieres
+                ayudar a que no se llene todo de vasos.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step__num" aria-hidden="true">04</span>
+            <div>
+              <h3>La piñata</h3>
+              <p>
+                De siete picos, uno por cada capa del modelo OSI. Habrá colación
+                y revancha para quien no le pegue ni al primer intento.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step__num" aria-hidden="true">05</span>
+            <div>
+              <h3>Cena de la carrera</h3>
+              <p>
+                Compartimos mesa, historias de código y planes para el próximo semestre.
+                La convivencia es el verdadero trabajo en equipo.
+              </p>
+            </div>
+          </li>
+          <li>
+            <span class="step__num" aria-hidden="true">06</span>
+            <div>
+              <h3>Baile y convivencia</h3>
+              <p>
+                Hasta que se acabe el ponche o alguien recuerde que hay proyecto final.
+                No hay código de vestimenta para bailar.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="detalles">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker"><i data-lucide="star" aria-hidden="true"></i> En resumen y sin detalle</p>
+        </header>
+
+        <div class="cards">
+          <article class="card">
+            <div class="card__icon"><i data-lucide="calendar-heart" aria-hidden="true"></i></div>
+            <h3>Fecha</h3>
+            <strong class="card__value">Viernes 18 de diciembre</strong>
+            <p>2026.</p>
+          </article>
+
+          <article class="card card--pending">
+            <div class="card__icon"><i data-lucide="clock-3" aria-hidden="true"></i></div>
+            <h3>Hora</h3>
+            <strong class="card__value">21:00 hrs</strong>
+            <p>La posada empieza al terminar el recorrido.</p>
+          </article>
+
+          <article class="card card--pending">
+            <div class="card__icon"><i data-lucide="map-pin" aria-hidden="true"></i></div>
+            <h3>Lugar</h3>
+            <strong class="card__value">Por confirmar</strong>
+            <p>Será en Miahuatlán de Porfirio Díaz. La ubicación exacta se comparte en cuanto esté lista.</p>
+          </article>
+
+          <article class="card">
+            <div class="card__icon"><i data-lucide="shirt" aria-hidden="true"></i></div>
+            <h3>Tipo de vestimenta</h3>
+            <strong class="card__value">Libre y comoda</strong>
+            <p>Suéter, bufanda o gorro. La calenda se camina, así que también: calzado cómodo.</p>
+          </article>
+        </div>
+
+        <p class="chips-title">Para no olvidar</p>
+        <ul class="chips">
+          <li class="chip"><i data-lucide="snowflake" aria-hidden="true"></i> Bufanda o suéter</li>
+          <li class="chip"><i data-lucide="music-2" aria-hidden="true"></i> Ganas de bailar</li>
+          <li class="chip"><i data-lucide="music-2" aria-hidden="true"></i> Ganas de divertirse</li>
+          <li class="chip"><i data-lucide="sparkles" aria-hidden="true"></i> Buen humor</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <p class="footer__script">¡Nos vemos el 18!</p>
+      <p class="footer__lead">Ponche, piñata y mucha convivencia para cerrar el año en grande.</p>
+
+      <div class="footer__actions">
+        <button class="btn btn--ghost" type="button" data-share>
+          <i data-lucide="share-2" aria-hidden="true"></i>
+          Compartir invitación
+        </button>
+        <button class="btn btn--ghost" type="button" data-pinata>
+          <i data-lucide="party-popper" aria-hidden="true"></i>
+          Romper la piñata
+        </button>
+      </div>
+
+      <p class="footer__note">Recuerda 18/12 a las 9:00 &middot; Actualizaciones en el grupo de la carrera
+      <div class="footer__meta">
+        <p>Licenciatura en Informática &middot; Universidad de la Sierra Sur</p>
+        <p class="mono">$ git commit -m "nos vemos en la posada"</p>
+      </div>
+      <p class="footer__copy">&copy; <span id="year">2026</span> &middot; Hecha con ponche, luces y un poquito de código.</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="vendor/lucide.min.js" defer></script>
+  <script src="script.js" defer></script>
+</body>
+</html>
