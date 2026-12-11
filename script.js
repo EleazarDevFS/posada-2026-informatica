@@ -13,7 +13,17 @@ const PINATA_MESSAGES = [
   "Piñata rota. Nos vemos el 18 de diciembre.",
   "Cayó más dulce que bugs en producción.",
   "Siete picos, siete capas del modelo OSI.",
-  "Ese golpe merece mención honorífica."
+  "Ese golpe merece mención honorífica.",
+  "Esto no venía en el temario de Informática.",
+  "Licenciatura en Informática: 1, piñata: 0.",
+  "La piñata hizo merge sin conflictos.",
+  "Compiló a la primera. Milagro de diciembre.",
+  "El bug era un punto y coma. Otra vez.",
+  "while (!piñata.rota) { golpe(); }",
+  "Error 404: piñata not found.",
+  "La base de datos quedó llena de caramelos.",
+  "Ese golpe fue un push directo a main.",
+  "La cola del ponche es FIFO."
 ];
 
 const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
