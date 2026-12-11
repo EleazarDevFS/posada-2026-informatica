@@ -431,7 +431,7 @@ p:last-child {
   fill: currentColor;
   filter: drop-shadow(0 8px 10px rgba(0, 0, 0, 0.3));
   transform-origin: 50% 0;
-  animation: sway 7s ease-in-out infinite alternate;
+  animation: sway 4.5s ease-in-out infinite alternate;
   animation-delay: var(--d, 0s);
   will-change: transform;
 }
@@ -446,10 +446,10 @@ p:last-child {
 
 @keyframes sway {
   from {
-    transform: rotate(-2.2deg);
+    transform: rotate(-10deg) skewX(-3deg);
   }
   to {
-    transform: rotate(2.2deg);
+    transform: rotate(10deg) skewX(3deg);
   }
 }
 
