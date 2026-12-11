@@ -5,7 +5,7 @@ const EVENT = {
   title: "Posada Informática 2026 · UNSIS",
   description:
     "Posada de la Licenciatura en Informática, después de la calenda por las calles de Miahuatlán.",
-  location: "Miahuatlán de Porfirio Díaz, Oaxaca (sede por confirmar)",
+  location: "Miahuatlán de Porfirio Díaz, Oaxaca",
   icsName: "posada-informatica-2026.ics"
 };
 
@@ -240,7 +240,7 @@ function drawConfetti() {
 }
 
 function setupPinata() {
-  let messageIndex = 0;
+  let lastMessageIndex = -1;
 
   $$("[data-pinata]").forEach((button) => {
     button.addEventListener("click", () => {
@@ -248,8 +248,13 @@ function setupPinata() {
       burst(rect.left + rect.width / 2, rect.top + rect.height / 2, 90);
       burst(window.innerWidth * (0.2 + Math.random() * 0.6), window.innerHeight * 0.18, 45);
 
-      toast(PINATA_MESSAGES[messageIndex % PINATA_MESSAGES.length]);
-      messageIndex += 1;
+      let index = Math.floor(Math.random() * PINATA_MESSAGES.length);
+      if (PINATA_MESSAGES.length > 1 && index === lastMessageIndex) {
+        index = (index + 1) % PINATA_MESSAGES.length;
+      }
+      lastMessageIndex = index;
+
+      toast(PINATA_MESSAGES[index]);
     });
   });
 }
