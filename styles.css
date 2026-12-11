@@ -179,15 +179,47 @@ p:last-child {
 }
 
 .btn--primary {
-  background: linear-gradient(150deg, #ffdf9e, var(--gold) 58%, #e59a26);
-  color: #2a1a05;
-  box-shadow: 0 14px 30px -14px rgba(243, 177, 60, 0.9),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: linear-gradient(150deg, #317974, #25625c 55%, #1c4a46);
+  color: var(--cream);
+  border-color: rgba(253, 245, 230, 0.18);
+  box-shadow: 0 14px 30px -14px rgba(28, 74, 70, 0.7),
+    inset 0 1px 0 rgba(255, 255, 255, 0.16);
+}
+
+.btn--primary::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: linear-gradient(
+    115deg,
+    transparent 32%,
+    rgba(255, 255, 255, 0.28) 50%,
+    transparent 68%
+  );
+  transform: translateX(-130%);
+  animation: btnSheen 5s ease-in-out infinite;
+  pointer-events: none;
+}
+
+@keyframes btnSheen {
+  0%,
+  55% {
+    transform: translateX(-130%);
+  }
+  80%,
+  100% {
+    transform: translateX(130%);
+  }
 }
 
 .btn--primary:hover {
-  box-shadow: 0 18px 38px -14px rgba(243, 177, 60, 1),
-    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+  border-color: rgba(253, 245, 230, 0.32);
+  box-shadow: 0 18px 38px -14px rgba(28, 74, 70, 0.9),
+    inset 0 1px 0 rgba(255, 255, 255, 0.22);
 }
 
 .btn--ghost {
