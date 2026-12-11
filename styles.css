@@ -745,6 +745,13 @@ p:last-child {
   font-weight: 700;
 }
 
+.step__num--time {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
 .timeline h3 {
   margin: 0 0 0.3rem;
   color: var(--ink);
@@ -787,6 +794,52 @@ p:last-child {
 
 .tag--pending {
   background: rgba(217, 58, 74, 0.1);
+  color: var(--red-dark);
+}
+
+/* Plus de la noche --------------------------------------------------------- */
+
+.pluses {
+  max-width: 760px;
+  margin: clamp(2.2rem, 5vw, 3.2rem) auto 0;
+}
+
+.pluses__title {
+  margin: 0 0 0.9rem;
+  color: var(--ink-soft);
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.2em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.pluses__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.pluses__list li {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid rgba(21, 36, 48, 0.12);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--ink);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.pluses__list svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
   color: var(--red-dark);
 }
 
@@ -864,6 +917,16 @@ p:last-child {
   line-height: 1.5;
 }
 
+.card__link {
+  color: var(--gold-light);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.card__link:hover {
+  color: var(--cream);
+}
+
 .chips-title {
   margin: 2.6rem 0 0.9rem;
   color: rgba(253, 245, 230, 0.6);
@@ -916,6 +979,21 @@ p:last-child {
 
 .split .lead {
   margin: 1rem 0 0;
+}
+
+.map-embed {
+  max-width: 760px;
+  margin: clamp(2.5rem, 6vw, 3.5rem) auto 0;
+  scroll-margin-top: 76px;
+}
+
+.map-card__frame {
+  display: block;
+  width: calc(100% + 3rem);
+  height: clamp(210px, 30vw, 280px);
+  margin: -1.5rem -1.5rem 1.4rem;
+  border: 0;
+  background: #dbe4e2;
 }
 
 .map-card {

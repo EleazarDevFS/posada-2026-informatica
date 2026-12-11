@@ -139,68 +139,56 @@
 
         <ol class="timeline">
           <li>
-            <span class="step__num" aria-hidden="true">01</span>
+            <span class="step__num step__num--time">21:00</span>
             <div>
-              <h3>La calenda</h3>
+              <h3>Apertura de puertas</h3>
               <p>
-                Recorremos las calles de Miahuatlán con la comunidad universitaria.
-                Trae gorro: se camina, se canta y se saluda a medio pueblo.
-              </p>
-              <span class="tag tag--pending">Punto de reunión por confirmar</span>
-            </div>
-          </li>
-          <li>
-            <span class="step__num" aria-hidden="true">02</span>
-            <div>
-              <h3>Llegada a la posada</h3>
-              <p>
-                Al terminar el recorrido nos reunimos en la sede. Aquí empieza lo bueno:
-                luces, música y caras conocidas de todos los semestres.
-              </p>
-              <span class="tag tag--pending">Sede por confirmar</span>
-            </div>
-          </li>
-          <li>
-            <span class="step__num" aria-hidden="true">03</span>
-            <div>
-              <h3>Ponche y buñuelos</h3>
-              <p>
-                Para entrar en calor después de la caminata. Trae tu taza si quieres
-                ayudar a que no se llene todo de vasos.
+                A las 21:00 se abre la puerta para que las personas que quieran
+                llegar puedan pasar. Es el inicio de la posada.
               </p>
             </div>
           </li>
           <li>
-            <span class="step__num" aria-hidden="true">04</span>
+            <span class="step__num step__num--time">21:30</span>
             <div>
-              <h3>La piñata</h3>
-              <p>
-                De siete picos, uno por cada capa del modelo OSI. Habrá colación
-                y revancha para quien no le pegue ni al primer intento.
-              </p>
+              <h3>Cena</h3>
+              <p>A las 21:30 se empieza a servir la cena.</p>
             </div>
           </li>
           <li>
-            <span class="step__num" aria-hidden="true">05</span>
+            <span class="step__num step__num--time">23:00</span>
             <div>
-              <h3>Cena de la carrera</h3>
-              <p>
-                Compartimos mesa, historias de código y planes para el próximo semestre.
-                La convivencia es el verdadero trabajo en equipo.
-              </p>
-            </div>
-          </li>
-          <li>
-            <span class="step__num" aria-hidden="true">06</span>
-            <div>
-              <h3>Baile y convivencia</h3>
-              <p>
-                Hasta que se acabe el ponche o alguien recuerde que hay proyecto final.
-                No hay código de vestimenta para bailar.
-              </p>
+              <h3>Dinámicas</h3>
+              <p>Las dinámicas planeadas empiezan a las 23:00.</p>
             </div>
           </li>
         </ol>
+
+        <div class="pluses">
+          <p class="pluses__title">Los plus de la noche</p>
+          <ul class="pluses__list">
+            <li>
+              <i data-lucide="trophy" aria-hidden="true"></i>
+              <span>Torito y su torneo</span>
+            </li>
+            <li>
+              <i data-lucide="popcorn" aria-hidden="true"></i>
+              <span>Barra de snacks</span>
+            </li>
+            <li>
+              <i data-lucide="martini" aria-hidden="true"></i>
+              <span>Barra de bebidas preparadas</span>
+            </li>
+            <li>
+              <i data-lucide="camera" aria-hidden="true"></i>
+              <span>Stand de fotos</span>
+            </li>
+            <li>
+              <i data-lucide="gamepad-2" aria-hidden="true"></i>
+              <span>Zona de juegos retro</span>
+            </li>
+          </ul>
+        </div>
       </div>
     </section>
 
@@ -222,29 +210,49 @@
             <div class="card__icon"><i data-lucide="clock-3" aria-hidden="true"></i></div>
             <h3>Hora</h3>
             <strong class="card__value">21:00 hrs</strong>
-            <p>La posada empieza al terminar el recorrido.</p>
+            <p>Apertura de puertas a las 21:00. La cena se sirve a las 21:30.</p>
           </article>
 
-          <article class="card card--pending">
+          <article class="card">
             <div class="card__icon"><i data-lucide="map-pin" aria-hidden="true"></i></div>
             <h3>Lugar</h3>
-            <strong class="card__value">Por confirmar</strong>
-            <p>Será en Miahuatlán de Porfirio Díaz. La ubicación exacta se comparte en cuanto esté lista.</p>
+            <strong class="card__value">Miahuatlán, Oaxaca</strong>
+            <p>La ubicación exacta está marcada en el mapa. <a class="card__link" href="#mapa">Ver el mapa</a></p>
           </article>
 
           <article class="card">
             <div class="card__icon"><i data-lucide="shirt" aria-hidden="true"></i></div>
             <h3>Tipo de vestimenta</h3>
-            <strong class="card__value">Libre y comoda</strong>
-            <p>Suéter, bufanda o gorro. La calenda se camina, así que también: calzado cómodo.</p>
+            <strong class="card__value">Ropa cómoda</strong>
+            <p>Habrá dinámicas y torito. Se recomienda ropa y calzado cómodos, o la vestimenta de su agrado.</p>
+          </article>
+        </div>
+
+        <div class="map-embed" id="mapa">
+          <article class="map-card">
+            <iframe
+              class="map-card__frame"
+              title="Mapa de la ubicación de la posada en Miahuatlán de Porfirio Díaz"
+              src="https://www.google.com/maps?q=16.344144,-96.593585&amp;z=17&amp;hl=es&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen></iframe>
+            <p class="map-card__eyebrow">Cómo llegar</p>
+            <h3>Ubicación de la posada</h3>
+            <p>Miahuatlán de Porfirio Díaz, Oaxaca. Abre el mapa para trazar tu ruta.</p>
+            <a class="btn btn--primary" href="https://maps.app.goo.gl/KtjCvgUTpe6GLKz96" target="_blank" rel="noopener">
+              <i data-lucide="external-link" aria-hidden="true"></i>
+              Abrir en Google Maps
+            </a>
+            <p class="map-card__note">La ubicación está marcada directamente en el mapa.</p>
           </article>
         </div>
 
         <p class="chips-title">Para no olvidar</p>
         <ul class="chips">
           <li class="chip"><i data-lucide="snowflake" aria-hidden="true"></i> Bufanda o suéter</li>
-          <li class="chip"><i data-lucide="music-2" aria-hidden="true"></i> Ganas de bailar</li>
-          <li class="chip"><i data-lucide="music-2" aria-hidden="true"></i> Ganas de divertirse</li>
+          <li class="chip"><i data-lucide="music-2" aria-hidden="true"></i> Ganas de participar</li>
+          <li class="chip"><i data-lucide="party-popper" aria-hidden="true"></i> Ganas de divertirse</li>
           <li class="chip"><i data-lucide="sparkles" aria-hidden="true"></i> Buen humor</li>
         </ul>
       </div>
